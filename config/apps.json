@@ -1,0 +1,52 @@
+{
+  "apps": [
+    {
+      "id": "pantallas.turnos",
+      "name": "pantallas.turnos",
+      "windowTitle": "pantallas.turnos",
+      "url": "https://turnometro.sdmkt.org/pantallaoptica?cred=",
+      "width": 1280,
+      "height": 800,
+      "fullscreen": false,
+      "kiosk": false,
+      "userAgent": "",
+      "graphics": {
+        "mode": "software"
+      },
+      "welcome": {
+        "enabled": true,
+        "delayMs": 2200,
+        "developerName": "Heriberto Delgado",
+        "message": "Preparando el entorno para abrir la aplicacion..."
+      },
+      "connectivity": {
+        "enabled": true,
+        "checkIntervalMs": 30000,
+        "forceHttp": true,
+        "testUrl": "",
+        "notifyOnRestore": true,
+        "banner": {
+          "offlineMessage": "pantallas.turnos: sin conexion a internet. Reintentando automaticamente...",
+          "restoredMessage": "pantallas.turnos: conexion restaurada correctamente.",
+          "offlineBackgroundColor": "#C2410C",
+          "restoredBackgroundColor": "#0F766E",
+          "textColor": "#FFFFFF",
+          "fontFamily": "Segoe UI, Arial, sans-serif",
+          "fontSizePx": 13,
+          "hideAfterMs": 2500
+        }
+      },
+      "autoUpdate": {
+        "enabled": true,
+        "provider": "github",
+        "feedUrl": "",
+        "githubOwner": "HeribertoKubuntu",
+        "githubRepo": "pantallas.turnos",
+        "private": false
+      },
+      "icon": "assets/icons/app.ico",
+      "iconWin": "assets/icons/app.ico",
+      "iconMac": "assets/icons/app.icns"
+    }
+  ]
+}
