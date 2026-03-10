@@ -490,7 +490,7 @@ async function promptToolbarCred(mainWindow, currentCred) {
   <body>
     <div class="card">
       <span class="badge">ACCESO</span>
-      <h1>Pantalla Optica SD</h1>
+      <h1>Pantalla Turnos SD</h1>
       <p>Escribe el ID de Clínica.</p>
       <form id="cred-form">
         <input id="cred-input" type="text" value="${escapeHtml(
